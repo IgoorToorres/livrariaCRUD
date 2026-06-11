@@ -1,0 +1,6 @@
+@livrariaCRUD_HostAddress = http://localhost:5100
+
+GET {{livrariaCRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
